@@ -1,0 +1,33 @@
+//trabalahndo com operadores
+
+let x = 8;
+let y = 5; 
+
+console.log("x =", x, "\n y=", y )
+
+let soma = x + y 
+
+console.log("A soma de x + y é", soma)
+
+//desafio 01 - as outras operações artimeticas
+// divisão, muiltiplicação e subtração(/, *, -)
+
+let divisao = x / y
+console.log("A divisão de x / y é", divisao)
+
+let multiplicacao = x * y
+console.log("A multiplicação de x * y é", multiplicacao)
+
+let subtracao = x - y
+console.log("A subtração de x - y é", subtracao)
+
+//somando valores direto no console
+console.log("somando numeros de 1 a 5 =", 1 + 2 + 3 + 4 + 5 );
+
+let valor1 = 12.5;
+let valor2 = 4.7;
+
+console.log("---- exibindo os valores das variaveis----")
+console.log("valor 1 é =", valor1, "valor 2 é", valor2)
+
+console.log("a soma de ", valor1, "+", valor2, "é:", valor1+valor2);
