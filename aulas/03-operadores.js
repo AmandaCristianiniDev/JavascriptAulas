@@ -32,7 +32,7 @@ console.log("valor 1 é =", valor1, "valor 2 é", valor2)
 
 console.log("a soma de ", valor1, "+", valor2, "é:", valor1+valor2);
 
-//operadores relacoionais ou comparadores 
+//operadores relacionais ou comparadores 
 let a = 22;
 let b = 6;
 
