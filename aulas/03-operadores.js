@@ -31,3 +31,11 @@ console.log("---- exibindo os valores das variaveis----")
 console.log("valor 1 é =", valor1, "valor 2 é", valor2)
 
 console.log("a soma de ", valor1, "+", valor2, "é:", valor1+valor2);
+
+//operadores relacoionais ou comparadores 
+let a = 22;
+let b = 6;
+
+console.log("--------")
+console.log("a =", a, "b =", b);
+console.log(" a é igual ao valor de b?", a == b); // Comparar igualdade
