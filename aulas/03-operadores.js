@@ -38,4 +38,10 @@ let b = 6;
 
 console.log("--------")
 console.log("a =", a, "b =", b);
-console.log(" a é igual ao valor de b?", a == b); // Comparar igualdade
+console.log(" a é igual ao valor de b?", a === b); // Comparar igualdade
+console.log(" a é diferente do valor de b?", a != b); // diferente
+console.log(" a é maior que b?", a > b); // Maior que
+console.log(" a é menor que b?", a < b); // menor que
+console.log(" a é maior ou igual a b?", a >= b); // Maior ou igual 
+console.log(" a é menor ou igual a b?", a <= b); // menor ou igual 
+
