@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>atividade10</title>
+</head>
+<body>
+    <script>
+        let valor = parseFloat(prompt("valor do produto"))
+        let porcentagem = parseFloat(prompt("porcentagem de desconto"))
+        let porc = (porcentagem / 100)
+        let desconto = (porc * valor)
+        let total = (valor - desconto)
+
+        if(total>=0) {
+            alert("total a pagar:" +total) 
+        }
+    </script>
+</body>
+</html>

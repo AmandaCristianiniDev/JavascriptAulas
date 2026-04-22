@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exemplo 02 - CNH</title>
+</head>
+<body>
+    <script>
+        // Ex: "10"(sting) em 10(valor numerico inteiro)
+        let idade = parseInt(prompt("Digite sua idade:")) 
+        let temCNH = prompt("Você tem CNH? (sim/não)")
+
+        if (idade >= 18 && temCNH === "sim"){
+            alert("Você pode dirigir!");
+        } else if (idade >= 18 && temCNH !== "sim"){
+            alert("Você tem idade para dirigir, mas não tem CNH!");
+        } else {
+            alert("Você não tem idade para dirigir!");
+        }
+    </script>
+</body>
+</html>

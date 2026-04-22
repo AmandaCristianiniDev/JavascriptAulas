@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>atividade04</title>
+</head>
+<body>
+    <script>
+      let valor1 = parseInt(prompt("Digite o primeiro valor:"));
+      let valor2 = parseInt(prompt("Digite o segundo valor:"));
+      let valor3 = parseInt(prompt("Digite o terceiro valor:"));
+     
+      if (valor1 > valor2 && valor1 > valor3 && valor2 > valor3) {
+        alert("A ordem dos números é: "+ valor1 + valor2 + valor3);
+        } else if (valor1 > valor2 && valor1 > valor3 && valor3 > valor2) {  
+        alert("A ordem dos números é: " + valor1 + ", " + valor3 + ", " + valor2);
+        } else if (valor2 > valor1 && valor2 > valor3 && valor1 > valor3) {
+        alert("A ordem dos números é: " + valor2 + ", " + valor1 + ", " + valor3);
+        } else if (valor2 > valor1 && valor2 > valor3 && valor3 > valor1) {
+        alert("A ordem dos números é: " + valor2 + ", " + valor3 + ", " + valor1);
+        } else if (valor3 > valor1 && valor3 > valor2 && valor1 > valor2) {
+        alert("A ordem dos números é: " + valor3 + ", " + valor1 + ", " + valor2);
+        } else if (valor3 > valor1 && valor3 > valor2 && valor2 > valor1) {
+        alert("A ordem dos números é: " + valor3 + ", " + valor2 + ", " + valor1);     
+         }         
+    </script>
+</body>
+</html>

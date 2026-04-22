@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade01</title>
+</head>
+<body>
+    <script>
+        let nota = parseFloat(prompt("Digite sua nota da prova 1:"));
+        let nota2 = parseFloat(prompt("Digite sua nota da prova 2:"));
+        let nota3 = parseFloat(prompt("Digite sua nota da prova 3:"));
+
+        let media1 = (nota *4 + nota2 *3 + nota3 *3);
+            let media = media1 / 10;
+
+        if (media >= 7) {
+            alert("Aprovado! :)");
+        } else if (media >= 5){
+            alert("Recuperação!");
+        } else {
+            alert("Reprovado! :(");
+        }
+    </script>
+</body>
+</html>

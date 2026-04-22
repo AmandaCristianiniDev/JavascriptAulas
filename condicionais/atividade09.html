@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>atividade09</title>
+</head>
+<body>
+    <script>
+        let altura = parseFloat(prompt("coloque a altura"))
+        let largura = parseFloat(prompt("coloque a altura"))
+        let profundidade = parseFloat(prompt("coloque a profundidade"))
+
+        if(altura === largura === profundidade){
+            alert("triangulo equilátero")
+        }
+        if(altura === largura || largura === profundidade || profundidade === altura){
+            alert("triangulo isoceles")
+        }
+        if(altura != largura != profundidade){
+            alert("triangulo escaleno")
+        }
+    </script>
+</body>
+</html>

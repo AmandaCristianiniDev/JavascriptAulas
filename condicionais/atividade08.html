@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>atividade08</title>
+</head>
+<body>
+    <script>
+        let peso = parseFloat(prompt("digite o seu peso"))
+        let altura = parseFloat(prompt("digite a sua altura"))
+
+        let alt = (altura * altura)
+        let IMC = alt / peso 
+
+        if(IMC <=18.5) {
+            alert("abaixo do peso")
+        }
+        if(IMC <=24.9) {
+            alert("peso normal")
+        }
+        if(IMC <=29.9) {
+            alert("exesso de peso")
+        }
+        if(IMC <=34.9) {
+            alert("obesidade grau I")
+        }
+        if(IMC <=35) {
+            alert("obesidade grau II")
+        }
+
+    </script>
+</body>
+</html>
