@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="html.png">
+    <title>Exercicio 03</title>
+</head>
+<body>
+    <script>
+    let total = 0;
+    let quantidade = 0;
+
+    while (true) {
+        let numero = parseInt(prompt("Digite um número (0 para sair):"));
+        if (numero === 0) {
+            break;
+        }
+        total += numero;
+        quantidade++;
+    }
+    if (quantidade > 0) {
+        const media = total / quantidade;
+        alert(`Você digitou ${quantidade} vezes e a média é ${media}`);
+    } else {
+        alert("Nenhum número foi digitado.");
+    }
+    </script>   
+</body>
+</html>

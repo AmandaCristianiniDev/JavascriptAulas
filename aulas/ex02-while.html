@@ -1,0 +1,32 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <link rel="icon" type="image/png" href="html.png"> 
+        <title>exemplo 02 - media</title>
+    </head>
+    <body>
+        <script>
+            let total = 0;
+            let quantidade = 0;
+            let numero = 0;
+            while (numero !== -1){
+                numero = parseInt(prompt("digite um numero (-1 para sair)"))
+                if (numero !== -1){
+                    total += numero;
+                    quantidade++
+
+                }
+            }
+
+            if (quantidade > 0){
+                const media = total /quantidade;
+                alert(` Ototal é ${total}, você digitou ${quantidade}
+                vezes e a media dos valores digitados é ${media.tofixed (2)}.`)
+            } else{
+                alert("nenhum valor foi digitado");
+            }
+        </script>
+    </body>
+    </html>
