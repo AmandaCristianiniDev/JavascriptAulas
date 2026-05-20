@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let coelho = 0;
+        let rato = 0;
+        let numero;
+        let tentativa = 0;
+
+        do{
+            numero = parseInt(prompt("quais são as cobaias"))
+            // if(numero !== 1 || numero !== 2){
+            //     alert("caso de errado")
+            // }
+
+
+            if (numero == 1){
+                coelho++
+                tentativa++
+            } else if (numero == 2){
+                rato++
+                tentativa++
+            }else {
+                alert("numero errado")
+            }
+          
+        }while(tentativa < 3)
+        alert(`Total de Cobaias: ${tentativa}, total de ratos: ${rato}, total de coelhos ${coelho}`)
+        
+    </script>
+</body>
+</html>

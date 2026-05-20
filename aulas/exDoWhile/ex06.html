@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let numeroAleatorio = Math.floor(Math.random () * 12) + 1;
+        // console.log(numeroAleatorio);
+        let tentativa = 1;
+        let numeroPalpite = 0;
+
+        do{
+            numeroPalpite = parseInt(prompt("Digite um palpite para o número secreto"))
+            tentativa++
+        }while (numeroPalpite !== numeroAleatorio)
+
+        alert(`Parabéns! Você acertou em ${tentativa} tentativas. E o número era ${numeroPalpite}`)
+        
+    </script>
+</body>
+</html>

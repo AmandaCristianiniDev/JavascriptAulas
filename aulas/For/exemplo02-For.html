@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exemplo 02 - For</title>
+</head>
+<body>
+    <script>
+        let inicio = parseInt(prompt("Digite o numero inicial"))
+        let fim = parseInt(prompt("Digite o numero final"))
+
+        let soma = 0;
+
+        for (let i = inicio; i<= fim; i++) {
+            if (i % 3 == 0) {
+                console.log(i)
+                soma += i;
+            }
+        }
+
+        alert(`A soma dos multiplos de três é: ${soma}`)
+    </script>
+</body>
+</html>
